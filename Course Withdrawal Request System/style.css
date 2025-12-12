@@ -1,0 +1,112 @@
+/* ====== GLOBAL ====== */
+body {
+  background: linear-gradient(135deg, #ff4d4d, #ff7676);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== FORM CARD ====== */
+.form-card {
+  max-width: 700px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  margin: 60px auto;
+  backdrop-filter: blur(10px);
+}
+
+/* ====== HEADERS ====== */
+h1, h2 {
+  color: #cc0000;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ====== INPUT FIELDS ====== */
+.input-field {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+.input-field:focus {
+  border-color: #cc0000;
+  box-shadow: 0 0 0 2px rgba(204, 0, 0, 0.2);
+}
+
+/* ====== LABELS ====== */
+label {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ====== SUBMIT BUTTON ====== */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #cc0000;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.btn-submit:hover {
+  background-color: #a80000;
+}
+
+/* ====== SUCCESS & ERROR MESSAGES ====== */
+.success-msg {
+  background-color: #d4edda;
+  color: #155724;
+  border-left: 6px solid #28a745;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+.error-msg {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-left: 6px solid #cc0000;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ====== BUTTON EFFECTS ====== */
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+.hover-scale:hover {
+  transform: scale(1.02);
+}
+
+/* ====== FOOTER ====== */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #fff;
+  font-weight: 500;
+  background-color: #cc0000;
+  margin-top: 30px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
